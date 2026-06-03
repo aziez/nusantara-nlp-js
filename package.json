@@ -1,0 +1,24 @@
+{
+  "name": "nusantara-nlp-js",
+  "version": "0.1.0",
+  "description": "Nusantara NLP library for JavaScript/TypeScript — Bahasa Indonesia",
+  "type": "module",
+  "main": "dist/index.js",
+  "module": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc && npm run copy-data",
+    "copy-data": "xcopy /E /I /Y src\\normalizer\\data dist\\normalizer\\data && xcopy /E /I /Y src\\stemmer\\kamus dist\\stemmer\\kamus && xcopy /E /I /Y src\\stopword\\data dist\\stopword\\data",
+    "prepare": "npm run build"
+  },
+  "keywords": ["nlp", "bahasa-indonesia", "indonesian", "stemmer", "tokenizer", "stopword", "normalizer"],
+  "author": "Aziz",
+  "license": "MIT",
+  "files": [
+    "dist/**"
+  ],
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.5.0"
+  }
+}
