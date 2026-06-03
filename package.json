@@ -1,24 +1,43 @@
 {
-  "name": "nusantara-nlp-js",
+  "name": "nusantara-nlp",
   "version": "0.1.0",
   "description": "Nusantara NLP library for JavaScript/TypeScript — Bahasa Indonesia",
+  "keywords": [
+    "nlp",
+    "bahasa-indonesia",
+    "indonesian",
+    "stemmer",
+    "tokenizer",
+    "stopword",
+    "normalizer"
+  ],
+  "homepage": "https://github.com/aziez/nusantara-nlp-js#readme",
+  "bugs": {
+    "url": "https://github.com/aziez/nusantara-nlp-js/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/aziez/nusantara-nlp-js.git"
+  },
+  "license": "MIT",
+  "author": "Aziz",
   "type": "module",
   "main": "dist/index.js",
-  "module": "dist/index.js",
   "types": "dist/index.d.ts",
+  "files": [
+    "dist/**"
+  ],
   "scripts": {
     "build": "tsc && npm run copy-data",
     "copy-data": "xcopy /E /I /Y src\\normalizer\\data dist\\normalizer\\data && xcopy /E /I /Y src\\stemmer\\kamus dist\\stemmer\\kamus && xcopy /E /I /Y src\\stopword\\data dist\\stopword\\data",
     "prepare": "npm run build"
   },
-  "keywords": ["nlp", "bahasa-indonesia", "indonesian", "stemmer", "tokenizer", "stopword", "normalizer"],
-  "author": "Aziz",
-  "license": "MIT",
-  "files": [
-    "dist/**"
-  ],
+  "dependencies": {
+    "undici-types": "^7.24.6"
+  },
   "devDependencies": {
     "@types/node": "^22.0.0",
     "typescript": "^5.5.0"
-  }
+  },
+  "module": "dist/index.js"
 }
